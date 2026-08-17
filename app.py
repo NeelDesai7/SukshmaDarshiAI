@@ -36,7 +36,7 @@ METADATA_PATH = os.path.join(DATASET_DIR, "metadata.csv")
 
 st.set_page_config(page_title="Drift-Sense", layout="wide")
 st.title("Drift-Sense: Navigation-Error Recovery")
-st.caption("Classical CV pipeline: CLAHE + Canny edges + multi-scale template matching. No deep learning.")
+st.caption("Classical CV pipeline: bilateral-filtered intensity + multi-scale template matching. No deep learning.")
 
 
 def save_upload_to_tempfile(uploaded_file) -> str:
