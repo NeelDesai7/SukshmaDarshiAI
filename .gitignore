@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+dataset/
+dataset_finfet/
+results/
+results_finfet/

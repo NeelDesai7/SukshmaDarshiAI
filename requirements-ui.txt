@@ -1,0 +1,5 @@
+# Optional: only needed to run the interactive demo UI (app.py).
+# The core pipeline (dataset_generator.py / inference.py / evaluate.py)
+# does NOT depend on this -- install requirements.txt only for those.
+-r requirements.txt
+streamlit>=1.30.0

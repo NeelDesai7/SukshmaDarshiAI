@@ -1,0 +1,10 @@
+# Pinned to the exact versions used in development (pip freeze), per the
+# submission's reproducibility requirement. Only the packages the core
+# pipeline (dataset_generator.py / inference.py / evaluate.py) actually
+# imports are listed -- see requirements-ui.txt for the optional demo app.
+opencv-python==5.0.0.93
+numpy==2.5.2
+scipy==1.18.0
+pandas==3.0.5
+matplotlib==3.11.1
+pillow==12.3.0
