@@ -5,3 +5,7 @@ dataset_finfet/
 results/
 results_finfet/
 .claude/
+ppt_work/
+*.pptx
+*.pdf
+~$*
